@@ -1,0 +1,20 @@
+name: discord-bot-eai
+
+services:
+  bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: discord-bot-eai
+
+    restart: always
+
+    env_file:
+      - .env
+
+    mem_limit: 512m
+    cpus: 0.5
+    
+    # command: npm start
+
+    
